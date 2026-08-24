@@ -18,7 +18,3 @@ Category
 
 - [@thechristdev](https://github.com/thechristdev)
 
-[img]https://i.ibb.co.com/7NkRFQqt/Screenshot-42.png[/img]
-[img][/img]
-[img][/img]
-[img]https://i.ibb.co.com/ZzjBhB95/Screenshot-41.png[/img]
